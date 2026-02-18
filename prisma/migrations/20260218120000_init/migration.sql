@@ -1,0 +1,2 @@
+-- Prisma initial migration SQL placeholder.
+-- Run `npx prisma migrate dev` to regenerate SQL for your environment.
