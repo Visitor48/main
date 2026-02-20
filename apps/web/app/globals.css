@@ -1,0 +1,3 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { background: radial-gradient(circle at top, #1a1a24, #0a0a0f); color: #f5f1e8; font-family: Inter, sans-serif; }
+.noir-card { @apply bg-black/40 border border-brass/40 rounded-xl p-6 shadow-2xl; }
