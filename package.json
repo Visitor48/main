@@ -1,0 +1,14 @@
+{
+  "name": "ironlands-rp",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": ["apps/*"],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w @ironlands/api\" \"npm run dev -w @ironlands/web\"",
+    "build": "npm run build -w @ironlands/api && npm run build -w @ironlands/web",
+    "test": "npm run test -w @ironlands/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

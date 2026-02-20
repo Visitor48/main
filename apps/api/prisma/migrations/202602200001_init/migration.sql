@@ -1,0 +1,1 @@
+-- Prisma migration placeholder. Run `npm run prisma:migrate -w @ironlands/api` to apply schema-generated SQL.
